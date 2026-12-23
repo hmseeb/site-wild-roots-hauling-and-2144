@@ -1,0 +1,39 @@
+<!doctype html>
+<!-- NOT the home page (that is src/routes/index.tsx). LeadrVision Auto blog reads this
+     file for the header, footer, styles, phone and business name of every /blog/ page.
+     vercel.json deletes it before each build, so it is never served. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f3a29">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700&amp;family=Bebas+Neue&amp;display=swap">
+<style>
+body{margin:0;background:oklch(0.9922 0.0022 145);color:oklch(0.203 0.0165 150);font-family:"Barlow",sans-serif}
+.sh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:16px 24px;background:oklch(0.203 0.0165 150);color:#fff}
+.sh img,.sf img{display:block;height:56px;width:auto}.sh nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+.sh a,.sf a{color:oklch(0.7955 0.0741 143.6);text-decoration:none;font-family:"Bebas Neue",sans-serif;font-size:1.15rem;letter-spacing:.025em}.sh a:hover,.sf a:hover{color:#fff}
+.sh a.cta{background:oklch(0.4152 0.0704 152.7);color:#fff;padding:8px 20px}
+.lv-blog{padding-top:56px!important}.lv-blog h1,.lv-blog h2{font-family:"Bebas Neue",sans-serif;font-weight:400!important;letter-spacing:.01em}
+.sf{background:oklch(0.3283 0.0577 154.05);color:rgb(255 255 255/.8);padding:48px 24px;text-align:center}.sf nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;margin:20px 0}.sf img{margin:0 auto}.sf p{margin:8px 0;font-size:.9rem}
+</style>
+<title>Wild Roots Hauling and Junk Removal</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Wild Roots Hauling and Junk Removal", "url": "https://wildrootshauling.com/", "telephone": "+14582092550", "areaServed": ["Springfield, OR", "Eugene, OR", "Lane County, OR"]}</script>
+</head>
+<body>
+<header class="sh">
+  <a href="/"><img src="/__l5e/assets-v1/93dd1721-9865-4034-898c-0a2c81405842/wild-roots-logo.png" alt="Wild Roots Hauling home"></a>
+  <nav aria-label="Primary"><a href="/">Home</a><a href="/#faq">FAQ</a><a href="/#estimate">Free estimate</a><a class="cta" href="tel:+14582092550">+1 458-209-2550</a></nav>
+</header>
+<main id="main"></main>
+<footer class="sf">
+  <img src="/__l5e/assets-v1/93dd1721-9865-4034-898c-0a2c81405842/wild-roots-logo.png" alt="">
+  <nav aria-label="Footer"><a href="/">Home</a><a href="/blog/">Blog</a><a href="/#estimate">Free estimate</a><a href="tel:+14582092550">+1 458-209-2550</a></nav>
+  <p>Serving Springfield, Eugene and all of Lane County</p>
+  <p>&copy; 2026 Wild Roots Hauling, LLC</p>
+</footer>
+</body>
+</html>

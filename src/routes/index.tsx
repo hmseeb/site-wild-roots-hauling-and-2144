@@ -529,6 +529,9 @@ function Index() {
               {PHONE}
             </a>
             <p className="text-sm">Serving all of Lane County</p>
+            <a href="/blog/" className="mt-2 block text-sm text-sage transition-colors hover:text-off-white">
+              Blog
+            </a>
           </div>
         </div>
         <div className="mx-auto mt-12 max-w-7xl border-t border-white/5 pt-8 text-center text-[10px] uppercase tracking-widest">
